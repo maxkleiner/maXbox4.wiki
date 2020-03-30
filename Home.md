@@ -89,8 +89,15 @@ http://www.softwareschule.ch/download/maxbox_starter68.pdf
 http://www.softwareschule.ch/download/maxbox_starter69.pdf
 [Tutorial 70 NoGUI Shell Code]
 http://www.softwareschule.ch/download/maxbox_starter70.pdf
-You find the most on pdf format by:
+[Tutorial 71 CGI Scripting] 
+http://www.softwareschule.ch/download/maxbox_starter71.pdf
+[Tutorial 72 Multilanguage Code]
+http://www.softwareschule.ch/download/maxbox_starter72.pdf
+
+You find the most on pdf format by like:
 
 http://www.softwareschule.ch/download/maxbox_starter2.pdf
 
 or at a whole package at:
+
+https://github.com/maxkleiner/maXbox4/releases/download/V4.2.4.80/all_maxbox_tutorials.zip
