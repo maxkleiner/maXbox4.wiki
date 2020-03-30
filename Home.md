@@ -89,8 +89,10 @@ http://www.softwareschule.ch/download/maxbox_starter68.pdf
 http://www.softwareschule.ch/download/maxbox_starter69.pdf
 [Tutorial 70 NoGUI Shell Code]
 http://www.softwareschule.ch/download/maxbox_starter70.pdf
+
 [Tutorial 71 CGI Scripting] 
 http://www.softwareschule.ch/download/maxbox_starter71.pdf
+
 [Tutorial 72 Multilanguage Code]
 http://www.softwareschule.ch/download/maxbox_starter72.pdf
 
